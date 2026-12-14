@@ -28,3 +28,19 @@ Expected: nodes=8 edges=6 layers=6 RESULT: PASS
 
 ### Use
 Paste to agent: Use graph-main-system. First read graph/graph.json + node-entry.json + edge-rules.json + layers.json, run scripts/verify-graph.py, only act when RESULT is PASS.
+
+
+## File Tree
+```
+graph-main-system/
+├── SKILL.md
+├── README.md
+├── LICENSE
+├── CHANGELOG.md
+├── SECURITY.md
+├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
+├── graph/
+├── scripts/verify-graph.py
+└── examples/
+```
