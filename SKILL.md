@@ -10,3 +10,6 @@ Entry: No entry, no graph. name unique+required. type/layer/parent/verifier/memo
 Gates: Trigger->check->gate->callback. Gate runs check. Agent must not write/edit check. Fix code not tests. Most end-to-end check is gate. Self-report invalid. SKIP=fail. Missing precondition=fail.
 First-scan: read-only scan -> sandbox rehearsal -> dry-run preview -> backup+restore-verified -> small batch -> full run. Permission is not sandbox.
 Workflow: read graph verify PASS -> competency questions -> pick type -> first-scan if new -> enter via node-entry -> task graph for order + dependency for blast radius -> gate passes -> status only by evidence + backup chain + update graph + verify hash.
+
+## Memory + Search
+This skill strengthens memory and search. Memory: L5 Memory-Config holds memory/config/skill, only referenced, never edited in place. New task must check L5 first. Duplicate does not create new node, only bump ref_count. memory_refs links task-memory-evidence, traceable. Status changes only by evidence + backup chain. Self-report invalid. Search: do not full-text scan first. Walk graph from entry node via belongs_to / references_memory / uses_skill / depends_on_config. Task graph gives order, dependency graph gives blast radius, evidence graph gives proof. No relationship -> text search. With relationship -> graph search, from keywords to relationships.
