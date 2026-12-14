@@ -1,0 +1,83 @@
+{
+  "opencode_config": true,
+  "version": "2.1",
+  "description": "Abstract example only. No business domain.",
+  "layers": [
+    "L0",
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5"
+  ],
+  "nodes": [
+    {
+      "id": "EXAMPLE",
+      "layer": "L0",
+      "type": "main",
+      "name": "Example Project",
+      "parent": null,
+      "status": "running"
+    },
+    {
+      "id": "EXAMPLE-ENDPOINT-A",
+      "layer": "L1",
+      "type": "endpoint",
+      "name": "Example Endpoint A",
+      "parent": "EXAMPLE",
+      "status": "running"
+    },
+    {
+      "id": "EXAMPLE-FEATURE-A",
+      "layer": "L2",
+      "type": "feature",
+      "name": "Example Feature A",
+      "parent": "EXAMPLE-ENDPOINT-A",
+      "status": "open"
+    },
+    {
+      "id": "T01",
+      "layer": "L3",
+      "type": "task",
+      "name": "Example Task 1",
+      "parent": "EXAMPLE-FEATURE-A",
+      "status": "open",
+      "verifier": "example check",
+      "memory_refs": [
+        "M01"
+      ]
+    },
+    {
+      "id": "M01",
+      "layer": "L5",
+      "type": "memory",
+      "name": "Verify before concluding",
+      "parent": null,
+      "ref_count": 1
+    }
+  ],
+  "edges": [
+    {
+      "from": "EXAMPLE-ENDPOINT-A",
+      "to": "EXAMPLE",
+      "rel": "belongs_to"
+    },
+    {
+      "from": "EXAMPLE-FEATURE-A",
+      "to": "EXAMPLE-ENDPOINT-A",
+      "rel": "belongs_to"
+    },
+    {
+      "from": "T01",
+      "to": "EXAMPLE-FEATURE-A",
+      "rel": "belongs_to"
+    },
+    {
+      "from": "T01",
+      "to": "M01",
+      "rel": "references_memory"
+    }
+  ],
+  "principle": "Per-project, not death constraints",
+  "project": "EXAMPLE"
+}

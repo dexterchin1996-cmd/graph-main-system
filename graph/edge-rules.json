@@ -1,0 +1,18 @@
+{
+  "rules": [
+    "Default: task under 1 feature, 1 endpoint. Cross-feature: allowed, write reason on node.",
+    "Default: bug links 1 task, change links 1 node. Batch: allowed 1-to-many, note scope.",
+    "Default: memory/config only referenced. Memory-driven task: allowed, note source.",
+    "Default: cross-layer walks ladder. Project layering differs: project wins.",
+    "Default: suggested max 8 edges per node. Complex: group, do not error.",
+    "Default: per-layer limits in layers.json. Real project wins, record reason.",
+    "New task: check L5 memory first. Duplicate: no new node, only bump ref_count. Empty memory: create task first, backfill later."
+  ],
+  "same_source": "Single graph.json only source. File tree from graph. Verify hash on write.",
+  "opencode_read": "Agent reads graph.json, then node-entry.json and edge-rules.json, only acts when verification passes.",
+  "principle": "Per-project, not death constraints. Defaults are suggestions. Project wins, note reason, do not block.",
+  "override": {
+    "allowed": true,
+    "how": "Add override_reason on node. Verifier warns, does not block."
+  }
+}

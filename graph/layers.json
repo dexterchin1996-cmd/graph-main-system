@@ -1,0 +1,50 @@
+{
+  "L0": {
+    "name": "Main",
+    "max_nodes": "Per-project, not death constraints",
+    "desc": "One project",
+    "project_override": true,
+    "override_rule": "Real project wins. Record reason, do not error.",
+    "suggest_max": 1
+  },
+  "L1": {
+    "name": "Endpoint",
+    "max_nodes": "Per-project, not death constraints",
+    "desc": "Whatever project actually has",
+    "project_override": true,
+    "override_rule": "Real project wins. Record reason, do not error.",
+    "suggest_max": 10
+  },
+  "L2": {
+    "name": "Feature",
+    "max_nodes": "Per-project, not death constraints",
+    "desc": "One capability area",
+    "project_override": true,
+    "override_rule": "Real project wins. Record reason, do not error.",
+    "suggest_max": 30
+  },
+  "L3": {
+    "name": "Task",
+    "max_nodes": "Per-project, not death constraints",
+    "desc": "One task under 1 feature by default",
+    "project_override": true,
+    "override_rule": "Real project wins. Record reason, do not error.",
+    "suggest_max": 100
+  },
+  "L4": {
+    "name": "Execution",
+    "max_nodes": "Per-project, not death constraints",
+    "desc": "Bug, change, verification",
+    "project_override": true,
+    "override_rule": "Real project wins. Record reason, do not error.",
+    "suggest_max": 200
+  },
+  "L5": {
+    "name": "Memory-Config",
+    "max_nodes": "Per-project, not death constraints",
+    "desc": "Memory, config, skill - only referenced",
+    "project_override": true,
+    "override_rule": "Real project wins. Record reason, do not error.",
+    "suggest_max": 50
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "entry_name": "Node entry config",
+  "rule": "No entry, no graph.",
+  "required_fields": [
+    {
+      "field": "type",
+      "required": "per-project",
+      "note": "Project real type wins."
+    },
+    {
+      "field": "layer",
+      "required": "per-project",
+      "note": "Project real layering wins."
+    },
+    {
+      "field": "name",
+      "required": true,
+      "note": "Unique inside project."
+    },
+    {
+      "field": "parent",
+      "required": "per-project",
+      "note": "Default 1 parent. Cross-feature: multiple allowed, write reason."
+    },
+    {
+      "field": "verifier",
+      "required": "per-project",
+      "note": "Fill if has, empty if not."
+    },
+    {
+      "field": "memory_refs",
+      "required": "per-project",
+      "note": "Reference if has, empty if not."
+    },
+    {
+      "field": "status",
+      "default": "open",
+      "note": "Project real status."
+    },
+    {
+      "field": "custom_fields",
+      "allowed": true,
+      "note": "Project may add custom fields."
+    },
+    {
+      "field": "override_reason",
+      "required_if_override": true,
+      "note": "Fill when breaking default."
+    }
+  ],
+  "principle": "Per-project, not death constraints.",
+  "project_config": {
+    "EXAMPLE": {
+      "ends": 2,
+      "note": "EXAMPLE has 2 endpoints. Real project wins."
+    },
+    "other_project": {
+      "note": "Change project_config only for new project."
+    }
+  }
+}
