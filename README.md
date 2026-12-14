@@ -14,7 +14,9 @@ This skill strengthens memory and search. Memory: L5 Memory-Config holds memory/
 ### Method 1: From GitHub (recommended)
 ```bash
 gh repo clone dexterchin1996-cmd/graph-main-system ~/merge_sandbox/graph-main-system
-cp -a ~/merge_sandbox/graph-main-system ~/.config/opencode/skills/graph-main-system
+mkdir -p ~/.config/opencode/skills/graph-main-system
+cd ~/merge_sandbox/graph-main-system
+cp -a SKILL.md README.md LICENSE CONTRIBUTING.md .gitignore graph scripts examples ~/.config/opencode/skills/graph-main-system/
 python3 ~/.config/opencode/skills/graph-main-system/scripts/verify-graph.py --graph ~/.config/opencode/skills/graph-main-system/graph
 ```
 Expected: nodes=8 edges=6 layers=6 RESULT: PASS
